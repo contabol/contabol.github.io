@@ -1,8 +1,8 @@
 {
-  "version": "2.0.82.2",
-  "url": "https://contabol.github.io/v2-7ac0fd0a/countup-2.0.82.2.zip",
-  "checksum": "ef1bf7b5238457be5ec5d8ffa72ef88dc6143e9e6667d5a4515adc4aefb2b9c5",
-  "signature": "W//hs6mViixy/h5aiwVAnp64qy+lEZ3wOnyuWHmuAsg6rZuECyJD69gJxYwdpIAciuU0Jpqb9VdAZv02zoUI+A==",
-  "notes": "Cierres de ventas por empresa y sede, editables en Bs, efectivo y Zelle; Bs/$ en el panel personal; utilidad por periodo; etiquetas por uso",
-  "date": "2026-12-05T02:21:18.260Z"
+  "version": "2.0.83",
+  "url": "https://contabol.github.io/v2-7ac0fd0a/countup-2.0.83.zip",
+  "checksum": "d5f2597aed4e30829cced65c7746feb5540ba10c02022fa6ac4d1038b9c16e64",
+  "signature": "HOduuNQmEp6xFJmdnsimIboWrUK2VjHI8e41rKa2HXW8OotiABS1cXq39THv9V9Ra/hEyRKJY+BUOK13tdlkiQ==",
+  "notes": "Pedir estrellas en Google Play dentro de la app",
+  "date": "2026-12-05T02:33:18.211Z"
 }
