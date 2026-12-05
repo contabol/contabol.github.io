@@ -1,8 +1,8 @@
 {
-  "version": "2.0.82.1",
-  "url": "https://contabol.github.io/v2-7ac0fd0a/countup-2.0.82.1.zip",
-  "checksum": "f8b9a1ae28075d8402879f043809bc67d9ea482ee2ad084a128627d06d02c344",
-  "signature": "MCx4GTsdcdO8fsWKhhOwEWFpFaEzRZQ00CQu+EMJWbOh+pao8279pVtXRVa9FNozAfiEVSloiGBCcbwK96o4pQ==",
-  "notes": "Pagos recurrentes: confirmar antes de eliminar, Deshacer, sin vencidos al cambiar el horario y aviso al momento",
-  "date": "2026-11-26T02:46:08.508Z"
+  "version": "2.0.82.2",
+  "url": "https://contabol.github.io/v2-7ac0fd0a/countup-2.0.82.2.zip",
+  "checksum": "ef1bf7b5238457be5ec5d8ffa72ef88dc6143e9e6667d5a4515adc4aefb2b9c5",
+  "signature": "W//hs6mViixy/h5aiwVAnp64qy+lEZ3wOnyuWHmuAsg6rZuECyJD69gJxYwdpIAciuU0Jpqb9VdAZv02zoUI+A==",
+  "notes": "Cierres de ventas por empresa y sede, editables en Bs, efectivo y Zelle; Bs/$ en el panel personal; utilidad por periodo; etiquetas por uso",
+  "date": "2026-12-05T02:21:18.260Z"
 }
